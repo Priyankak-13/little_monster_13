@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Priyankak-13/little_monster_13/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Priyankak-13/little_monster_13/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Priyankak-13/little_monster_13/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Priyankak-13/little_monster_13/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Priyankak-13/little_monster_13/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Priyankak-13/little_monster_13/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Priyankak-13/little_monster_13/tree/master/0066-plus-one) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Priyankak-13/little_monster_13/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Priyankak-13/little_monster_13/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Priyankak-13/little_monster_13/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Priyankak-13/little_monster_13/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Priyankak-13/little_monster_13/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/Priyankak-13/little_monster_13/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Priyankak-13/little_monster_13/tree/master/0242-valid-anagram) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Priyankak-13/little_monster_13/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Priyankak-13/little_monster_13/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Priyankak-13/little_monster_13/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/Priyankak-13/little_monster_13/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Priyankak-13/little_monster_13/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0345-reverse-vowels-of-a-string) |
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Priyankak-13/little_monster_13/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Priyankak-13/little_monster_13/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Priyankak-13/little_monster_13/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Priyankak-13/little_monster_13/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Priyankak-13/little_monster_13/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Priyankak-13/little_monster_13/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Priyankak-13/little_monster_13/tree/master/0088-merge-sorted-array) |
