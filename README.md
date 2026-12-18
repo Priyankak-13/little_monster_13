@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Priyankak-13/little_monster_13/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Priyankak-13/little_monster_13/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyankak-13/little_monster_13/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Priyankak-13/little_monster_13/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Priyankak-13/little_monster_13/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/Priyankak-13/little_monster_13/tree/master/0228-summary-ranges) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Priyankak-13/little_monster_13/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Priyankak-13/little_monster_13/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Priyankak-13/little_monster_13/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Priyankak-13/little_monster_13/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Priyankak-13/little_monster_13/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Priyankak-13/little_monster_13/tree/master/0268-missing-number) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Priyankak-13/little_monster_13/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 ## Sorting
 |  |
 | ------- |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Priyankak-13/little_monster_13/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Priyankak-13/little_monster_13/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Priyankak-13/little_monster_13/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Priyankak-13/little_monster_13/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Priyankak-13/little_monster_13/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Priyankak-13/little_monster_13/tree/master/0268-missing-number) |
@@ -230,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0387-first-unique-character-in-a-string) |
 ## Design
 |  |
@@ -256,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
