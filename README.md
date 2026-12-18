@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Priyankak-13/little_monster_13/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3731-find-missing-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Priyankak-13/little_monster_13/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/Priyankak-13/little_monster_13/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0387-first-unique-character-in-a-string) |
 | [0705-design-hashset](https://github.com/Priyankak-13/little_monster_13/tree/master/0705-design-hashset) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [3731-find-missing-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Priyankak-13/little_monster_13/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Priyankak-13/little_monster_13/tree/master/0628-maximum-product-of-three-numbers) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [3731-find-missing-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
 | ------- |
