@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Priyankak-13/little_monster_13/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Priyankak-13/little_monster_13/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Priyankak-13/little_monster_13/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Priyankak-13/little_monster_13/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Priyankak-13/little_monster_13/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Priyankak-13/little_monster_13/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Priyankak-13/little_monster_13/tree/master/0073-set-matrix-zeroes) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Priyankak-13/little_monster_13/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Priyankak-13/little_monster_13/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Priyankak-13/little_monster_13/tree/master/0073-set-matrix-zeroes) |
 ## Dynamic Programming
 |  |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Priyankak-13/little_monster_13/tree/master/0054-spiral-matrix) |
 | [3925-concatenate-array-with-reverse](https://github.com/Priyankak-13/little_monster_13/tree/master/3925-concatenate-array-with-reverse) |
 ## Trie
 |  |
