@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Priyankak-13/little_monster_13/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Priyankak-13/little_monster_13/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Priyankak-13/little_monster_13/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Priyankak-13/little_monster_13/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Priyankak-13/little_monster_13/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Priyankak-13/little_monster_13/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Priyankak-13/little_monster_13/tree/master/0137-single-number-ii) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Priyankak-13/little_monster_13/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Priyankak-13/little_monster_13/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Priyankak-13/little_monster_13/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Priyankak-13/little_monster_13/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0416-partition-equal-subset-sum](https://github.com/Priyankak-13/little_monster_13/tree/master/0416-partition-equal-subset-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyankak-13/little_monster_13/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
