@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Priyankak-13/little_monster_13/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/Priyankak-13/little_monster_13/tree/master/0724-find-pivot-index) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1748-sum-of-unique-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/1748-sum-of-unique-elements) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Priyankak-13/little_monster_13/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Priyankak-13/little_monster_13/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Priyankak-13/little_monster_13/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0387-first-unique-character-in-a-string) |
 | [0705-design-hashset](https://github.com/Priyankak-13/little_monster_13/tree/master/0705-design-hashset) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1748-sum-of-unique-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/1748-sum-of-unique-elements) |
 | [3731-find-missing-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0387-first-unique-character-in-a-string) |
+| [1748-sum-of-unique-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/1748-sum-of-unique-elements) |
 ## Design
 |  |
 | ------- |
