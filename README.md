@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Priyankak-13/little_monster_13/tree/master/1021-remove-outermost-parentheses) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Priyankak-13/little_monster_13/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Priyankak-13/little_monster_13/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyankak-13/little_monster_13/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Bit Manipulation
 |  |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Priyankak-13/little_monster_13/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Priyankak-13/little_monster_13/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0416-partition-equal-subset-sum](https://github.com/Priyankak-13/little_monster_13/tree/master/0416-partition-equal-subset-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Priyankak-13/little_monster_13/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyankak-13/little_monster_13/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Priyankak-13/little_monster_13/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
