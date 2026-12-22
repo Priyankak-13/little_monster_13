@@ -18,11 +18,6 @@ class Solution {
         }
 
         int deletions = 0;
-
-        for(int i = 0; i < 26 - (distinct - k); i++) {
-
-        }
-
         int remove = distinct - k;
 
         for(int i = 0; i < 26 && remove > 0; i++){
