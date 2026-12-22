@@ -1,19 +1,25 @@
 class Solution {
     public List<List<Integer>> generate(int numRows) {
 
-        List<List<Integer>> result = new ArrayList<>();
-        for(int i = 0; i< numRows; i++){
-                List<Integer> row = new ArrayList<>();
+        List<List<Integer>> ans = new ArrayList<>();
 
-                for(int k = 0; k<=i; k++){
-                    row.add(1);
-                }
+        for (int n = 1; n <= numRows; n++) {
 
-                for(int j = 1; j<i; j++){
-                    row.set(j, result.get(i-1).get(j) + result.get(i-1).get(j-1));
-                }
-                result.add(row);
+            List<Integer> row = new ArrayList<>();
+            long res = 1;
+
+            row.add(1);
+
+            for (int i = 1; i < n; i++) {
+                res = res * (n - i);
+                res = res / i;
+
+                row.add((int) res);
+            }
+
+            ans.add(row);
         }
-        return result;
+
+        return ans;
     }
 }
