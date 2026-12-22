@@ -22,7 +22,7 @@ class Solution {
 
         for(int i = 0; i < 26 && remove > 0; i++){
             if(freq[i] > 0) {
-                deletions += freq[i];
+                deletions = deletions += freq[i];
                 remove--;
             }
         }
