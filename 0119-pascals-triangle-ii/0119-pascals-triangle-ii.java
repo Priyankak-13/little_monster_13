@@ -1,17 +1,21 @@
 class Solution {
     public List<Integer> getRow(int rowIndex) {
+
+        int n = rowIndex + 1;
         
+        long ans = 1;
 
-        List<Integer> row = new ArrayList<>();
+        List<Integer> result = new ArrayList<>();
 
-        for(int i = 0; i <= rowIndex; i++){
+        result.add((int) ans);
 
-            row.add(1);
+        for(int i = 1; i < n; i++) {
 
-            for(int j = i - 1; j > 0; j--){
-                row.set(j, row.get(j - 1) + row.get(j));
-            }
+            ans = ans * (n - i);
+            ans = ans / i;
+
+            result.add((int) ans);
         }
-        return row;
+        return result;
     }
 }
