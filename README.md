@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Priyankak-13/little_monster_13/tree/master/0705-design-hashset) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1748-sum-of-unique-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/1748-sum-of-unique-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyankak-13/little_monster_13/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Priyankak-13/little_monster_13/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Priyankak-13/little_monster_13/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyankak-13/little_monster_13/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyankak-13/little_monster_13/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Priyankak-13/little_monster_13/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Priyankak-13/little_monster_13/tree/master/0628-maximum-product-of-three-numbers) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Priyankak-13/little_monster_13/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyankak-13/little_monster_13/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Priyankak-13/little_monster_13/tree/master/0455-assign-cookies) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyankak-13/little_monster_13/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Priyankak-13/little_monster_13/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyankak-13/little_monster_13/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Priyankak-13/little_monster_13/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## String Matching
 |  |
@@ -253,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Priyankak-13/little_monster_13/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Priyankak-13/little_monster_13/tree/master/0387-first-unique-character-in-a-string) |
 | [1748-sum-of-unique-elements](https://github.com/Priyankak-13/little_monster_13/tree/master/1748-sum-of-unique-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyankak-13/little_monster_13/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
 |  |
 | ------- |
