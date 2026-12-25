@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Priyankak-13/little_monster_13/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Priyankak-13/little_monster_13/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Priyankak-13/little_monster_13/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Priyankak-13/little_monster_13/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Priyankak-13/little_monster_13/tree/master/0628-maximum-product-of-three-numbers) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Priyankak-13/little_monster_13/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Priyankak-13/little_monster_13/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -295,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Priyankak-13/little_monster_13/tree/master/0002-add-two-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Priyankak-13/little_monster_13/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
