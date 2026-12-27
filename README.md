@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Priyankak-13/little_monster_13/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyankak-13/little_monster_13/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyankak-13/little_monster_13/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Priyankak-13/little_monster_13/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Priyankak-13/little_monster_13/tree/master/0672-bulb-switcher-ii) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Priyankak-13/little_monster_13/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Priyankak-13/little_monster_13/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Priyankak-13/little_monster_13/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Priyankak-13/little_monster_13/tree/master/0054-spiral-matrix) |
 | [3842-toggle-light-bulbs](https://github.com/Priyankak-13/little_monster_13/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Priyankak-13/little_monster_13/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/Priyankak-13/little_monster_13/tree/master/3925-concatenate-array-with-reverse) |
 ## Trie
 |  |
