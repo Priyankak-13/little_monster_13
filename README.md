@@ -327,4 +327,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Priyankak-13/little_monster_13/tree/master/0128-longest-consecutive-sequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Priyankak-13/little_monster_13/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
